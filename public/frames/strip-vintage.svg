@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1800" fill="none">
+  <!-- Vintage Film Strip — only border elements, transparent center -->
+  
+  <!-- Left film strip edge -->
+  <rect x="0" y="0" width="32" height="1800" fill="#2a1f0e"/>
+  <!-- Right film strip edge -->
+  <rect x="568" y="0" width="32" height="1800" fill="#2a1f0e"/>
+  <!-- Top border -->
+  <rect x="0" y="0" width="600" height="24" fill="#2a1f0e"/>
+  <!-- Bottom border -->
+  <rect x="0" y="1740" width="600" height="60" fill="#2a1f0e"/>
+  
+  <!-- Horizontal dividers between photos -->
+  <rect x="0" y="430" width="600" height="24" fill="#2a1f0e"/>
+  <rect x="0" y="862" width="600" height="24" fill="#2a1f0e"/>
+  <rect x="0" y="1294" width="600" height="24" fill="#2a1f0e"/>
+  
+  <!-- Left sprocket holes -->
+  <rect x="6" y="40" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="70" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="100" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="130" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="160" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="190" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="220" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="250" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="280" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="310" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="340" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="370" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="400" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="470" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="500" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="530" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="560" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="590" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="620" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="650" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="680" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="710" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="740" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="770" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="800" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="830" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="900" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="930" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="960" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="990" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1020" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1050" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1080" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1110" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1140" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1170" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1200" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1230" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1260" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1330" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1360" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1390" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1420" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1450" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1480" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1510" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1540" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1570" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1600" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1630" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1660" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1690" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="6" y="1720" width="14" height="10" rx="2" fill="#1a1208"/>
+  
+  <!-- Right sprocket holes -->
+  <rect x="580" y="40" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="70" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="100" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="130" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="160" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="190" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="220" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="250" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="280" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="310" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="340" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="370" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="400" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="470" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="500" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="530" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="560" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="590" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="620" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="650" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="680" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="710" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="740" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="770" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="800" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="830" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="900" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="930" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="960" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="990" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1020" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1050" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1080" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1110" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1140" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1170" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1200" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1230" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1260" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1330" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1360" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1390" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1420" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1450" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1480" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1510" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1540" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1570" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1600" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1630" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1660" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1690" width="14" height="10" rx="2" fill="#1a1208"/>
+  <rect x="580" y="1720" width="14" height="10" rx="2" fill="#1a1208"/>
+  
+  <!-- Frame numbers -->
+  <text x="10" y="425" font-family="'Courier New', monospace" font-size="10" fill="#c9a96e" opacity="0.7">01A</text>
+  <text x="10" y="855" font-family="'Courier New', monospace" font-size="10" fill="#c9a96e" opacity="0.7">02A</text>
+  <text x="10" y="1288" font-family="'Courier New', monospace" font-size="10" fill="#c9a96e" opacity="0.7">03A</text>
+  <text x="10" y="1735" font-family="'Courier New', monospace" font-size="10" fill="#c9a96e" opacity="0.7">04A</text>
+  
+  <!-- Bottom vintage text -->
+  <text x="300" y="1775" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#c9a96e" opacity="0.9">— vintage memories —</text>
+</svg>

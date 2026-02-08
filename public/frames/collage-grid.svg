@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="mintGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="100%" stop-color="#00c9a7"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  
+  <!-- NO background — transparent overlay -->
+  
+  <!-- Neon mint border -->
+  <rect x="4" y="4" width="1192" height="792" rx="14" stroke="url(#mintGrad)" stroke-width="4" fill="none" filter="url(#neonGlow)"/>
+  
+  <!-- Grid division lines -->
+  <line x1="600" y1="14" x2="600" y2="786" stroke="#00f5d4" stroke-width="2" opacity="0.5" filter="url(#neonGlow)"/>
+  <line x1="14" y1="400" x2="1186" y2="400" stroke="#00f5d4" stroke-width="2" opacity="0.5" filter="url(#neonGlow)"/>
+  
+  <!-- Intersection + corner dots -->
+  <circle cx="600" cy="400" r="5" fill="#00f5d4" opacity="0.7"/>
+  <circle cx="600" cy="14" r="3" fill="#00f5d4" opacity="0.5"/>
+  <circle cx="600" cy="786" r="3" fill="#00f5d4" opacity="0.5"/>
+  <circle cx="14" cy="400" r="3" fill="#00f5d4" opacity="0.5"/>
+  <circle cx="1186" cy="400" r="3" fill="#00f5d4" opacity="0.5"/>
+  
+  <!-- Bottom label with background pill -->
+  <rect x="520" y="760" width="160" height="28" rx="14" fill="rgba(0,0,0,0.5)"/>
+  <text x="600" y="780" text-anchor="middle" font-family="'Arial Black', sans-serif" font-size="14" font-weight="800" fill="#00f5d4" letter-spacing="3" filter="url(#neonGlow)">COLLAGE</text>
+</svg>

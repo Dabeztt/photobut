@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1800" fill="none">
+  <!-- Classic White Strip — borders only, transparent center -->
+  
+  <!-- White border around each photo slot -->
+  <rect x="0" y="0" width="600" height="430" rx="8" fill="white"/>
+  <rect x="20" y="20" width="560" height="390" rx="6" fill="black" fill-opacity="0"/>
+  
+  <rect x="0" y="430" width="600" height="30" fill="white"/>
+  
+  <rect x="0" y="430" width="600" height="430" rx="8" fill="white"/>
+  <rect x="20" y="450" width="560" height="390" rx="6" fill="black" fill-opacity="0"/>
+  
+  <rect x="0" y="860" width="600" height="30" fill="white"/>
+  
+  <rect x="0" y="860" width="600" height="430" rx="8" fill="white"/>
+  <rect x="20" y="880" width="560" height="390" rx="6" fill="black" fill-opacity="0"/>
+  
+  <rect x="0" y="1290" width="600" height="30" fill="white"/>
+  
+  <rect x="0" y="1290" width="600" height="510" rx="8" fill="white"/>
+  <rect x="20" y="1310" width="560" height="390" rx="6" fill="black" fill-opacity="0"/>
+  
+  <!-- Bottom branding area (white strip) -->
+  <text x="300" y="1760" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-style="italic" fill="#555">Photo Booth</text>
+  <circle cx="220" cy="1756" r="5" fill="#ff6b6b"/>
+  <circle cx="380" cy="1756" r="5" fill="#00f5d4"/>
+</svg>
