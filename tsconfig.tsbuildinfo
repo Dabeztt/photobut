@@ -1,1 +1,0 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/cameraview.tsx","./src/components/modeselector.tsx","./src/components/photoeditor.tsx","./src/data/filters.ts","./src/data/frames.ts","./src/hooks/usecamera.ts","./src/hooks/usecountdown.ts","./src/utils/exportimage.ts","./src/utils/framegenerator.ts"],"version":"5.7.3"}
