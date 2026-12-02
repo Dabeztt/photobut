@@ -10,11 +10,9 @@
   },
   "dependencies": {
     "framer-motion": "^12.33.0",
-    "konva": "^9.3.16",
     "lucide-react": "^0.563.0",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-konva": "^19.0.3"
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@types/react": "^19.0.0",
